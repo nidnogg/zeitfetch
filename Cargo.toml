@@ -28,7 +28,6 @@ strum = "0.25.0"
 strum_macros = "0.25.3"
 sysinfo = "0.29.11"
 termsize = "0.1.8"
-terminal_size = "0.4.1"
 unicode-segmentation = "1.10.1"
 unicode-width = "0.2.0"
 
