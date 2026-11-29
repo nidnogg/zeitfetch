@@ -20,15 +20,14 @@ readme = "README.md"
 [dependencies]
 home = "0.5.3"
 lazy_static = "1.4.0"
-phf = { version = "0.11.2", features = ["macros"] }
+phf = { version = "0.14.0", features = ["macros"] }
 regex = "1.7.3"
 serde = { version = "1.0.159", features = ["derive"] }
 serde_json = "1.0.95"
-strum = "0.25.0"
-strum_macros = "0.25.3"
+strum = "0.28.0"
+strum_macros = "0.28.0"
 sysinfo = "0.29.11"
 termsize = "0.1.8"
-terminal_size = "0.4.1"
 unicode-segmentation = "1.10.1"
 unicode-width = "0.2.0"
 
@@ -37,4 +36,4 @@ unicode-width = "0.2.0"
 winapi = { version = "0.3.9", features = ["processenv", "consoleapi"] }
 
 [dev-dependencies]
-rstest = "0.26.0"
+rstest = "0.29.0"
